@@ -1,5 +1,5 @@
 Welcome to the Software-Engineering-Project-2017 wiki!
-#Pre-Requisites
+# Pre-Requisites
 -> Latest browser : Chrome or Firefox preferable
 -> Localhost 
 -> latest php 7.x and SQL 3.x
