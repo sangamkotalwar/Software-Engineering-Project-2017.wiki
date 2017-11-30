@@ -1,8 +1,8 @@
 Welcome to the Software-Engineering-Project-2017 wiki!
 # Pre-Requisites
--> Latest browser : Chrome or Firefox preferable
--> Localhost 
--> latest php 7.x and SQL 3.x
+-> Latest browser : Chrome or Firefox preferable <br/>
+-> Localhost <br/>
+-> latest php 7.x and SQL 3.x <br/>
 # Software Requirement Specification
 We all go through the trouble of googling about any function, data type or syntax while coding while learning a new programming language. Programming Assistant is a Web App where the user can search a keyword/task and get all the help about it with a code snippet and description, in whichever language user chooses from the ones provided by the system.
 The user can even ask questions like how can we validate a password and get the description and code snippet for the same. It can be used by him/her while coding!
